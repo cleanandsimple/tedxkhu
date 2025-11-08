@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>소개 — TEDxKHU 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --ted-red: #E62B1E; }
+    .ted-red { color: var(--ted-red); }
+    .bg-ted-red { background-color: var(--ted-red); }
+  </style>
+</head>
+<body class="antialiased text-white bg-black">
+ <header class="sticky top-0 z-40 bg-black/80 backdrop-blur border-b border-zinc-700">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center">
+      <img src="tedxkhu_logo.png" alt="TEDxKHU Logo" class="h-[80px] md:h-[100px] w-auto">
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-base">
+      <a href="about.html" class="hover:opacity-80">About TEDx</a>
+      <a href="organizers.html" class="hover:opacity-80">TEDxKHU팀</a>
+      <a href="event.html" class="hover:opacity-80">지난 이벤트</a>
+      <a href="apply.html" class="ted-red font-medium">스피커 지원하기</a>
+      <a href="faq.html" class="hover:opacity-80">FAQ</a>
+      <a href="contact.html" class="hover:opacity-80">제휴·컨택</a>
+    </nav>
+
+    <div class="flex items-center gap-2 text-sm">
+      <button data-lang="ko" class="lang-btn font-medium">KR</button>
+      <span class="text-zinc-500">|</span>
+      <button data-lang="en" class="lang-btn">EN</button>
+    </div>
+  </div>
+</header>
+
+
+  <section class="py-24 text-center px-6 max-w-3xl mx-auto">
+    <h1 class="text-4xl font-extrabold mb-6">TEDx란 무엇인가? / What is TEDx?</h1>
+    <p class="text-zinc-300 leading-relaxed text-lg mb-10">
+      TEDx는 TED로부터 라이선스를 받아 지역 커뮤니티가 독립적으로 운영하는 행사입니다. 이 행사는 
+      "Ideas Worth Spreading (널리 퍼져야 할 아이디어)" 라는 TED의 정신을 바탕으로, 지역 사회 내에서 
+      의미 있는 생각과 대화를 확산시키는 것을 목표로 합니다.
+    </p>
+    <p class="text-zinc-300 leading-relaxed text-lg mb-10">
+      TEDx is an independently organized event licensed by TED. Rooted in the spirit of "Ideas Worth Spreading," 
+      TEDx events aim to cultivate meaningful conversations and share impactful ideas within local communities.
+    </p>
+  </section>
+
+  <footer class="py-10 border-t border-zinc-700 text-center text-sm text-zinc-500">
+    © 2026 TEDxKHU — This independent TEDx event is operated under license from TED.
+  </footer>
+</body>
+</html>

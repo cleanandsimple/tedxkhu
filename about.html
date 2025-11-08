@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About TEDx — TEDxKHU</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --ted-red: #E62B1E; }
+    .ted-red { color: var(--ted-red); }
+    .bg-ted-red { background-color: var(--ted-red); }
+  </style>
+</head>
+
+<body class="bg-black text-white antialiased">
+
+<!-- HEADER (same across all pages) -->
+<header class="sticky top-0 z-40 bg-black/80 backdrop-blur border-b border-zinc-700">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center">
+      <img src="tedxkhu_logo.png" alt="TEDxKHU Logo" class="h-[80px] md:h-[100px] w-auto">
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-base">
+      <a href="about.html" class="hover:opacity-80">About TEDx</a>
+      <a href="organizers.html" class="hover:opacity-80">TEDxKHU팀</a>
+      <a href="event.html" class="hover:opacity-80">지난 이벤트</a>
+      <a href="apply.html" class="ted-red font-medium">스피커 지원하기</a>
+      <a href="faq.html" class="hover:opacity-80">FAQ</a>
+      <a href="contact.html" class="hover:opacity-80">제휴·컨택</a>
+    </nav>
+
+    <div class="flex items-center gap-2 text-sm">
+      <button data-lang="ko" class="lang-btn font-medium">KR</button>
+      <span class="text-zinc-500">|</span>
+      <button data-lang="en" class="lang-btn">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="py-20 max-w-4xl mx-auto px-6">
+  <h1 class="text-3xl font-bold mb-8">About TED & TEDx</h1>
+  <p class="text-zinc-300 leading-7 whitespace-pre-line">
+TED는 “Ideas Change Everything”를 모토로 매년 300개가 넘는 강연을 주최하며 아이디어의 가치와 이를 공동체와 공유하는 것의 중요성을 전하고 있는 비영리 단체입니다. 
+    <img src="tedx.jpeg"
+      alt="TED Conference Stage"
+      class="max-w-3xl mx-auto max-h-[500px] object-cover rounded-xl mt-8 border border-zinc-700 shadow-lg">
+
+TEDx는 TED의 공식 라이센스를 바탕으로 TED의 철학을 지역 사회에 전하고 지역 공동체 대화의 장을 활성화하는 데 이바지하고 있습니다. 
+전 세계적으로 매년 3000개 이상의 TEDx 행사가 개최되고 있으며, 한국에서도 TEDxSeoul, TEDxBusan, TEDxKHU, TEDxYonsei, TEDxSNU 등 대학교를 비롯한 다양한 단체들에서 TEDx 행사가 활발하게 주최되고 있습니다.</p>
+  </p>
+</section>
+
+<footer class="py-10 border-t border-zinc-700 text-center text-sm text-zinc-500">
+ © 2026 TEDxKHU — This independent TEDx event is operated under license from TED.
+</footer>
+
+</body>
+</html>

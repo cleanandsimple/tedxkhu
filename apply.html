@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TEDxKHU 스피커 지원하기</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --ted-red: #E62B1E; }
+    .ted-red { color: var(--ted-red); }
+    .bg-ted-red { background-color: var(--ted-red); }
+  </style>
+</head>
+
+<body class="bg-black text-white antialiased">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-40 bg-black/80 backdrop-blur border-b border-zinc-700">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center">
+      <img src="tedxkhu_logo.png" alt="TEDxKHU Logo" class="h-[80px] md:h-[100px] w-auto">
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-base">
+      <a href="about.html" class="hover:opacity-80">About TEDx</a>
+      <a href="organizers.html" class="hover:opacity-80">TEDxKHU팀</a>
+      <a href="event.html" class="hover:opacity-80">지난 이벤트</a>
+      <a href="apply.html" class="ted-red font-medium">스피커 지원하기</a>
+      <a href="faq.html" class="hover:opacity-80">FAQ</a>
+      <a href="contact.html" class="hover:opacity-80">제휴·컨택</a>
+    </nav>
+
+    <div class="flex items-center gap-2 text-sm">
+      <button data-lang="ko" class="lang-btn font-medium">KR</button>
+      <span class="text-zinc-500">|</span>
+      <button data-lang="en" class="lang-btn">EN</button>
+    </div>
+  </div>
+</header>
+
+
+<section class="py-20 max-w-3xl mx-auto px-6">
+
+  <h1 class="text-3xl font-bold mb-8">TEDxKHU 스피커 지원하기</h1>
+
+  <p class="text-zinc-300 leading-relaxed mb-12 whitespace-pre-line">
+당신이 가진 아이디어의 힘을 믿고, TEDxKHU 2026 Winter Event에서 나누어주세요.
+TEDx 강연의 제한시간은 18분입니다.
+  </p>
+
+  <form action="https://formspree.io/f/mwpwwrww" method="POST" class="space-y-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+  <div>
+    <label class="block mb-2 text-sm text-zinc-100">성함</label>
+    <input name="name" class="w-full bg-black border border-zinc-600 p-3 rounded-lg" required>
+  </div>
+
+  <div>
+    <label class="block mb-2 text-sm text-zinc-100">소속 / 직업</label>
+    <input name="affiliation" class="w-full bg-black border border-zinc-600 p-3 rounded-lg">
+  </div>
+
+</div>
+
+    <div>
+      <label class="block mb-2 text-sm text-zinc-100">이메일</label>
+      <input type="email" name="email" class="w-full bg-black border border-zinc-600 p-3 rounded-lg" required>
+    </div>
+
+    <div>
+      <label class="block mb-2 text-sm text-zinc-100">공유하고자 하는 핵심 아이디어를 한 문장으로 표현해주세요.</label>
+      <input name="idea" class="w-full bg-black border border-zinc-600 p-3 rounded-lg" required>
+    </div>
+
+    <div>
+      <label class="block mb-2 text-sm text-zinc-100">이 아이디어에 도달하게 된 여정 또는 관찰을 들려주세요.</label>
+      <textarea name="journey" rows="4" class="w-full bg-black border border-zinc-600 p-3 rounded-lg" required></textarea>
+    </div>
+
+    <div>
+      <label class="block mb-2 text-sm text-zinc-100">이 아이디어는 왜 중요합니까? </label>
+      <textarea name="context" rows="3" class="w-full bg-black border border-zinc-600 p-3 rounded-lg" required></textarea>
+    </div>
+
+    <div>
+      <label class="block mb-2 text-sm text-zinc-100">이 이야기는 청중에게 어떤 영감을 불러오고 변화를 가져올 수 있을까요?</label>
+      <textarea name="impact" rows="3" class="w-full bg-black border border-zinc-600 p-3 rounded-lg" required></textarea>
+    </div>
+
+    <!-- CATEGORY CHECKBOXES -->
+    <div>
+      <label class="block mb-3 text-sm text-zinc-100">이 이야기는 어떤 분야에 속하나요? (최대 3개 선택)</label>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm text-zinc-100">
+
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="모험/탐험" class="accent-red-600">모험 / 탐험</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="식품/농업" class="accent-red-600">식품 / 농업</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="과학/의학" class="accent-red-600">과학 / 의학</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="건축" class="accent-red-600">건축</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="법/인권" class="accent-red-600">법 / 인권</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="사회과학" class="accent-red-600">사회과학</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="예술/디자인/문학" class="accent-red-600">예술 / 디자인 / 문학</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="미디어/엔터테인먼트" class="accent-red-600">미디어 / 엔터테인먼트</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="스포츠" class="accent-red-600">스포츠</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="비즈니스/경제" class="accent-red-600">비즈니스 / 경제</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="음악" class="accent-red-600">음악</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="기술" class="accent-red-600">기술</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="교육" class="accent-red-600">교육</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="종교/철학/영성" class="accent-red-600">종교 / 철학 / 영성</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="환경" class="accent-red-600">환경</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="category" value="기타" class="accent-red-600">기타</label>
+      </div>
+    </div>
+
+    <button class="bg-ted-red px-6 py-3 rounded-xl font-semibold w-full">
+      TEDxKHU 스피커 지원하기
+    </button>
+
+  </form>
+
+</section>
+
+<footer class="py-10 border-t border-zinc-700 text-center text-sm text-zinc-500">
+  © 2026 TEDxKHU — This independent TEDx event is operated under license from TED.
+</footer>
+
+</body>
+</html>
